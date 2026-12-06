@@ -55,9 +55,9 @@ texture as easy as possible.
 
 %prep
 %setup -qn %{name}-%{version}.orig
-%patch0 -p1 -b .debian
-%patch1 -p0 -b .CVE-2010-1519
-%patch2 -p1 -b .libpng15
+%patch 0 -p1 -b .debian
+%patch 1 -p0 -b .CVE-2010-1519
+%patch 2 -p1 -b .libpng15
 
 install -m 0644 %{SOURCE1} ./Makefile
 
